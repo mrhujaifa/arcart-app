@@ -1,15 +1,17 @@
 import { z } from "zod";
 
 export const bannerSchema = z.object({
-  name: z.string().min(2, "Name is required"),
+  name: z.string().trim().min(2, "Name is required").max(60),
 
-  username: z.string().min(2, "Username is required"),
+  username: z.string().trim().min(1, "Username is required").max(60),
 
-  country: z.string().optional(),
+  avatar: z.string().optional(),
 
-  location: z.string().optional(),
+  country: z.string().trim().max(60).optional(),
 
-  customText: z.string().optional(),
+  location: z.string().trim().max(100).optional(),
+
+  customText: z.string().trim().max(150).optional(),
 });
 
 export type BannerFormValues = z.infer<typeof bannerSchema>;

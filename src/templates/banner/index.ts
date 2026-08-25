@@ -1,3 +1,4 @@
 import template from "./template.json";
+import { BannerTemplate } from "./types";
 
-export default template;
+export const bannerTemplate = template as BannerTemplate;

@@ -7,6 +7,7 @@ export interface TextLayer {
   y: number;
   fontSize: number;
   color: string;
+  fontWeight?: number;
 }
 
 export interface ImageLayer {
@@ -16,6 +17,7 @@ export interface ImageLayer {
   y: number;
   width: number;
   height: number;
+  radius?: number;
 }
 
 export interface BannerTemplate {
