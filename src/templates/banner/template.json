@@ -1,0 +1,32 @@
+{
+  "id": "arc-banner",
+  "width": 1500,
+  "height": 500,
+  "background": "/templates/arc-banner.png",
+  "layers": [
+    {
+      "type": "image",
+      "field": "avatar",
+      "x": 100,
+      "y": 150,
+      "width": 200,
+      "height": 200
+    },
+    {
+      "type": "text",
+      "field": "name",
+      "x": 350,
+      "y": 180,
+      "fontSize": 60,
+      "color": "#ffffff"
+    },
+    {
+      "type": "text",
+      "field": "username",
+      "x": 350,
+      "y": 260,
+      "fontSize": 30,
+      "color": "#ffffff"
+    }
+  ]
+}
