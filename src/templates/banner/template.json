@@ -2,49 +2,50 @@
   "id": "arc-banner",
   "width": 1500,
   "height": 500,
-  "background": "/templates/arc-banner.svg",
+  "background": "/templates/arc-banner.png",
   "layers": [
     {
       "type": "image",
       "field": "avatar",
-      "x": 100,
-      "y": 150,
-      "width": 200,
-      "height": 200,
-      "radius": 100
+      "x": 185,
+      "y": 94,
+      "width": 218,
+      "height": 223,
+      "radius": 105
     },
     {
       "type": "text",
       "field": "name",
-      "x": 350,
-      "y": 205,
-      "fontSize": 60,
-      "color": "#ffffff",
+      "x": 480,
+      "y": 270,
+      "fontSize": 40,
+      "color": "#2C1A0E",
       "fontWeight": 700
     },
     {
       "type": "text",
       "field": "username",
-      "x": 350,
-      "y": 265,
-      "fontSize": 30,
-      "color": "#cbd5e1"
+      "x": 480,
+      "y": 330,
+      "fontSize": 24,
+      "color": "#8C4A27",
+      "fontWeight": 600
     },
     {
       "type": "text",
       "field": "location",
-      "x": 350,
-      "y": 320,
-      "fontSize": 26,
-      "color": "#94a3b8"
+      "x": 480,
+      "y": 370,
+      "fontSize": 22,
+      "color": "#5C4E43"
     },
     {
       "type": "text",
       "field": "customText",
-      "x": 350,
-      "y": 390,
-      "fontSize": 24,
-      "color": "#ffffff"
+      "x": 480,
+      "y": 410,
+      "fontSize": 22,
+      "color": "#3D2B1F"
     }
   ]
 }
